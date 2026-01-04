@@ -69,9 +69,11 @@ _Linux VM overview (running) after deployment_
 _Successfully connected to the (SSH) Azure CLI terminal (bash)_
 
 <img width="1366" height="768" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/233aef51-ba94-4ea9-a4b3-65590b3c420b" />
-_Resources in the Resource group (named: IntroAzureRG)
+
+_Resources in the Resource group (named: IntroAzureRG)_
 
 <img width="1366" height="768" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/98da3ca0-ac9a-4ef4-97e9-2bdc68f142b8" />
+
 _All resources in the Resource Manager_
 
 <img width="1366" height="768" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/4d85cee0-4b4d-4348-b5b2-5cf67b683d9d" />
