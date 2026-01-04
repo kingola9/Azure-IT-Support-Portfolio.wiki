@@ -30,11 +30,12 @@ This portfolio showcases real-world Azure projects demonstrating my ability to s
 **What I Did:**
 - Deployed Linux VMs using Azure Portal and ARM templates
 - Configured SSH and password authentication
-- Troubleshot OS disk, OSProfile, and SSH access issues
+- Troubleshoot OS disk, OSProfile, and SSH access issues
 - Managed VM lifecycle using Azure CLI
 
 ---
 
 ## 🔗 Contact
 **Name:** Abeeb Olabode 
+
 **LinkedIn:** https://www.linkedin.com/in/abeeb-olabode-916104393
