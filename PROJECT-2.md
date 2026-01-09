@@ -45,7 +45,7 @@ Deployment Method: Azure Portal & ARM-compatible image
 
 ---
 
-##🎯 Project Objective
+## 🎯 Project Objective
 
 Create and configure an Azure Virtual Machine
 
@@ -112,12 +112,7 @@ _Connecting through SSH Azure CLI_
 
 ![Screenshot_20260105-120508](https://github.com/user-attachments/assets/acb84045-d0e8-4e72-9f0b-b341c2bce9d4)
 
-_Connected successfully on Azure CLI (SSH)_
-
-Terminal or RDP session showing successful login
-
-
-> 💡 This VM represents a gold image configuration.
+_Connected successfully on Azure CLI (SSH)_ 
 
 
 
@@ -147,20 +142,14 @@ exit
 
 _Azure CLI (overview)_
 
-📸 Screenshots to add (Linux):
+## Pro Tip: In the case where the terminal don't display the confirmation of the generalization of the VM, it's crucial to login again after exit to confirm.
+After entering your username and password or SSH key to login again and the terminal display:
+ _permission denied, try again later._
+This error simply it indicates that your VM has been generalized just as below:
 
-Terminal showing waagent -deprovision+user command
+<img width="auto" height="auto" alt="Screenshot (191)" src="https://github.com/user-attachments/assets/85b2b219-a63f-4b0a-9f2a-c076f75964d2" />
 
-Terminal confirming command completed successfully
-
-
-
-📸 Screenshots to add (Windows):
-
-Sysprep configuration window
-
-VM status showing Stopped after Sysprep
-
+_The error message above simply indicates that our VM has been generalized for capturing_
 
 
 ---
@@ -173,14 +162,12 @@ Navigate to the VM
 
 Click Stop → ensure status shows Deallocated
 
+![Screenshot (187)~2](https://github.com/user-attachments/assets/85478aec-340f-49f7-b3cc-803594eaf432)
 
-📸 Screenshots to add:
-
-VM status showing Stopped (Deallocated) in Azure Portal
+_VM status showing Stopped (Deallocated) in Azure Portal_
 
 
 > ⚠️ Skipping this step will cause image capture to fail.
-
 
 
 
@@ -198,22 +185,33 @@ VM status showing Stopped (Deallocated) in Azure Portal
 
 Image name
 
-Resource group (recommended: separate RG for images)
+4. Confirm and create 
+
+![Screenshot (160)~2](https://github.com/user-attachments/assets/1ab43416-e248-4509-994e-102495500119)
+
+_Click on Capture at the VM overview page at the top to crear your image_
 
 
-
-4. Confirm and create
-
+<img width="auto" height="auto" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/cb96b71a-e379-422d-93b3-4df59ac7bada" />
 
 
-📸 Screenshots to add:
+_Clicked on managed disk and also clicked on automatically delete original VM_
 
-Capture screen showing Managed Image selected
+<img width="auto" height="auto" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/e6a7025b-65f8-44ea-a715-40ecc68d6cfd" />
 
-Image creation success notification
+_Confirm and Create image (named: My-VM-Ubuntu-Custom-Image-20260101053248), then wait for deployment_
 
-Custom Image listed under Images
 
+![Screenshot_20260106-172405~2](https://github.com/user-attachments/assets/aaaf46b9-50a8-4b3f-8ac6-fe5f1d543355)
+
+_Successfully deployed the captured imaged while automatically deleted the VM overview_
+
+![Screenshot_20260106-172617~3](https://github.com/user-attachments/assets/934317f9-a92a-4e1f-a189-58d7784708d3)
+
+_Custom Captured image (overview)_
+
+
+Resource group (recommended: separate group for Custom Images)
 
 ✅ The VM is automatically deleted after capture (if selected).
 
@@ -234,17 +232,13 @@ Custom Image listed under Images
 4. Download the template and parameters file
 
 
+<img width="auto" height="auto" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/553f67dc-f5e2-4a5c-a35c-d4257b1a05c6" />
 
-📸 Screenshots to add:
-
-Resource Group Export template option
-
-ARM template JSON preview
-
-Template download confirmation
+_Exported template and downloaded it._
 
 
 🎉 The template can now be reused to redeploy infrastructure when needed.
+
 
 
 ---
@@ -274,9 +268,11 @@ Exported template files on local machine
 
 ## OS Profile Error
 
-Cause: VM was not generalized before capture
+###Cause: 
 
-Fix:
+VM was not generalized before capture
+
+###Fix:
 
 Recreate VM
 
@@ -290,7 +286,9 @@ Capture again
 
 ## OS Disk / Managed Disk Error
 
-### Cause: Disk was referenced incorrectly or deleted
+### Cause: 
+
+Disk was referenced incorrectly or deleted
 
 ### Fix:
 
