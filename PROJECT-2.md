@@ -77,9 +77,13 @@ Export the VM deployment template for reuse
 
 
 ![Screenshot (160)~2](https://github.com/user-attachments/assets/008b998e-e58b-4bf3-b2da-84f429351551)
+_VM overview (running)_
 
+![Screenshot_20260106-172617~3](https://github.com/user-attachments/assets/d1f7a003-7d10-47f2-b9ca-0ec89f773c96)
+_Captured custom image (overview)_
 
-📸 Screenshot: Azure resource flow showing VM → Image → Template
+<img width="auto" height="auto" alt="Screenshot (95)" src="https://github.com/user-attachments/assets/1394e38e-8391-4077-9c9a-6f6b5ea14e1d" />
+_Azure resource flow showing VM ➡️ Image ➡️ Vnet_
 
 
 ---
@@ -100,9 +104,7 @@ Confirm VM boots and runs correctly
 
 ![Screenshot (160)~2](https://github.com/user-attachments/assets/008b998e-e58b-4bf3-b2da-84f429351551)
 
-_Azure Portal VM Overview page (VM running) with OS details_
-
-VM OS details (Ubuntu / Windows)
+_Created and configured the VM (Running) which shows the OS details (Linux//Ubuntu)_
 
 ![Screenshot_20260105-120144](https://github.com/user-attachments/assets/d7620d0f-018a-43cf-873d-19adcabd0afc)
 
@@ -128,32 +130,28 @@ Terminal or RDP session showing successful login
 
 Connect via SSH and run:
 
+```bash
 sudo waagent -deprovision+user
+```
+
+<img width="auto" height="auto" alt="Screenshot (184)" src="https://github.com/user-attachments/assets/46dded37-e46f-4ce3-bd4c-ff80c096f154" />
+
+ _Then enter y command_
 
 Then:
+```bash
+exit 
+```
 
-exit
+<img width="auto" height="auto" alt="Screenshot (185)" src="https://github.com/user-attachments/assets/866c436d-a49a-49c6-867e-48026061e198" />
+
+_Azure CLI (overview)_
 
 📸 Screenshots to add (Linux):
 
 Terminal showing waagent -deprovision+user command
 
 Terminal confirming command completed successfully
-
-
-🔹 For Windows VM
-
-1. RDP into the VM
-
-
-2. Run Sysprep:
-
-System Cleanup Action: Enter System Out-of-Box Experience (OOBE)
-
-Check Generalize
-
-Shutdown option: Shutdown
-
 
 
 
